@@ -1,0 +1,7 @@
+connector,inlet,current_a,voltage_v,max_temp_c,typical_use
+C5,C6,2.5,250,70,"laptop PSU, small appliances"
+C7,C8,2.5,250,70,"power adapters, radios"
+C13,C14,10,250,70,"PC, monitor, server, UPS"
+C15,C16,10,250,120,"kettles, heating appliances"
+C19,C20,16,250,70,"server, PDU, high power"
+C21,C22,16,250,155,"high temperature / high power"
