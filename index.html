@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IEC 60320 Power Cord Reference &amp; VDE / KEMA-KEUR / c-ETL-us Certificate Lookup</title>
+  <meta name="description" content="Open MIT engineering reference for IEC 60320 couplers (C5/C7/C13/C15/C19/C20) and component-level safety certificate lookup for EU Schuko (VDE 40056729, 40057746, KEMA-KEUR 35-146621) and North America NEMA 5-15 (c-ETL-us 5029463)." />
+  <link rel="canonical" href="https://dongsheng123132.github.io/iec-60320-reference/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "IEC 60320 Coupler Reference & EU Schuko (VDE/KEMA) / US NEMA 5-15 (c-ETL-us) BOM Verification Guide",
+    "dateModified": "2026-12-05",
+    "inLanguage": ["en", "zh-CN"],
+    "url": "https://dongsheng123132.github.io/iec-60320-reference/",
+    "author": { "@type": "Person", "name": "He Fangsheng (Hequbing)", "url": "https://www.hequbing.com/en" }
+  }
+  </script>
+  <style>
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:#f8fafc; color:#0f172a; line-height:1.65; }
+    header { background:#0f172a; color:#fff; padding:24px 20px; }
+    header .w, main, footer { max-width:980px; margin:0 auto; }
+    main { padding:24px 20px 56px; }
+    h1 { margin:0 0 8px; font-size:26px; }
+    h2 { margin:30px 0 12px; font-size:20px; border-bottom:1px solid #e2e8f0; padding-bottom:6px; }
+    table { width:100%; border-collapse:collapse; background:#fff; border:1px solid #e2e8f0; font-size:14px; margin:12px 0 20px; }
+    th, td { padding:10px 12px; border-bottom:1px solid #e2e8f0; text-align:left; vertical-align:top; }
+    th { background:#f1f5f9; }
+    .note { background:#eff6ff; border:1px solid #bfdbfe; border-radius:8px; padding:12px 16px; font-size:14px; color:#1e3a8a; }
+    code { background:#e2e8f0; padding:1px 5px; border-radius:4px; font-size:13px; }
+    a { color:#1d4ed8; }
+    footer { padding:20px; border-top:1px solid #e2e8f0; color:#475569; font-size:13px; }
+  </style>
+</head>
+<body>
+  <header><div class="w">
+    <h1>IEC 60320 &amp; AC Power Cord Safety Certificate Lookup (EN / 中文)</h1>
+    <p style="margin:0;color:#cbd5e1">MIT-licensed engineering reference for EU Schuko (VDE / KEMA-KEUR) &amp; USA/Canada NEMA 5-15 (c-ETL-us) cord sets · Updated 2026-12-05</p>
+  </div></header>
+  <main>
+    <div class="note">
+      <strong>Engineering Disclosure / 披露说明：</strong>Component-level example SKUs and certificate numbers below are drawn from consulting client <strong>Shenzhen Coptic Electronics Co., Ltd (CPENT)</strong> (<a href="https://new.cptele.com/" rel="noopener">new.cptele.com</a>; factory: Wuzhou Coptic Electronics Co., Ltd.). Always confirm live status directly on official VDE, DEKRA/KEMA, and Intertek ETL directories before production release.
+    </div>
+
+    <h2>1. Germany / EU Schuko Cord Set BOM (<code>CPT-15</code> + <code>H05VV-F</code> + <code>CPT-03</code> C13)</h2>
+    <p>Target markets: Germany, Netherlands, France, Austria, Belgium, Nordics. Reference page: <a href="https://new.cptele.com/products/ac-power-cords/cpt-15-eu-schuko-plug/" rel="noopener">CPT-15 EU Schuko (EN)</a> · <a href="https://new.cptele.com/zh/products/ac-power-cords/cpt-15-eu-schuko-plug/" rel="noopener">中文页</a>.</p>
+    <table>
+      <thead><tr><th>Part</th><th>Model / Spec</th><th>Certificate No.</th><th>Standard &amp; Body</th><th>Official Lookup</th></tr></thead>
+      <tbody>
+        <tr><td>Plug (CEE 7/7)</td><td><code>CPT-15</code> (16A 250V~)</td><td><strong>KEMA-KEUR 35-146621</strong> (2024-09-11)</td><td>DEKRA (NL) · IEC 60884-1, NEN 1020:2019, DIN VDE 0620-2-1</td><td><a href="https://www.dekra-product-safety.com/en/certified-products" rel="noopener noreferrer">DEKRA Registry ↗</a></td></tr>
+        <tr><td>Flexible Cable</td><td><code>H05VV-F 3G0.75 / 1.0 / 1.5 / 2.5 mm²</code></td><td><strong>VDE 40056729</strong> (2023-04-24)</td><td>VDE (DE) · DIN EN 50525-2-11 (VDE 0285-525-2-11)</td><td><a href="https://www.vde.com/tic-en/marks-and-certificates/vde-approved-products/search" rel="noopener noreferrer">VDE Search ↗</a></td></tr>
+        <tr><td>IEC C13 Coupler</td><td><code>CPT-03</code> (10A 250V~)</td><td><strong>VDE 40057746</strong></td><td>VDE (DE) · DIN EN IEC 60320-1</td><td><a href="https://www.vde.com/tic-en/marks-and-certificates/vde-approved-products/search" rel="noopener noreferrer">VDE Search ↗</a></td></tr>
+      </tbody>
+    </table>
+
+    <h2>2. USA / Canada Grounded Cord Set BOM (<code>CPT-14</code> + <code>SJT</code> + <code>CPT-01/02</code>)</h2>
+    <p>Target markets: USA &amp; Canada (c-ETL-us listed to UL &amp; CSA standards). Reference page: <a href="https://new.cptele.com/products/ac-power-cords/cpt-14-usa-3-pin-plug/" rel="noopener">CPT-14 NEMA 5-15 (EN)</a> · <a href="https://new.cptele.com/zh/products/ac-power-cords/cpt-14-usa-3-pin-plug/" rel="noopener">中文页</a>.</p>
+    <table>
+      <thead><tr><th>Part</th><th>Model / Spec</th><th>Control / Report No.</th><th>Standard &amp; Body</th><th>Official Lookup</th></tr></thead>
+      <tbody>
+        <tr><td>Plug (NEMA 5-15P)</td><td><code>CPT-14</code> (125V 10–15A; <code>CPT-14A</code> 20A)</td><td><strong>c-ETL-us 5029463</strong> (Report 240125167GZU-001)</td><td>Intertek · UL 817, CSA C22.2#21</td><td><a href="https://ramuk.intertekconnect.com/WebClients/ITS/DLP/products.nsf/$$Search?OpenForm" rel="noopener noreferrer">Intertek ETL Directory ↗</a></td></tr>
+        <tr><td>Flexible Cord</td><td><code>SJT / SJTW / SVT</code> (18–10 AWG, 60–105°C, 300V, VW-1)</td><td><strong>c-ETL-us 5029463</strong> (Report 240125166GZU-001)</td><td>Intertek · UL 62, CSA C22.2#49</td><td><a href="https://ramuk.intertekconnect.com/WebClients/ITS/DLP/products.nsf/$$Search?OpenForm" rel="noopener noreferrer">Intertek ETL Directory ↗</a></td></tr>
+        <tr><td>Appliance Coupler</td><td><code>CPT-01 / CPT-02 / CPT-07</code></td><td><strong>c-ETL-us 5029463</strong> (Report 240125174GZU-001)</td><td>Intertek · UL 60320-1, CSA C22.2#60320-1</td><td><a href="https://ramuk.intertekconnect.com/WebClients/ITS/DLP/products.nsf/$$Search?OpenForm" rel="noopener noreferrer">Intertek ETL Directory ↗</a></td></tr>
+      </tbody>
+    </table>
+
+    <h2>3. Download Machine-Readable CSV/JSON &amp; Full Guide</h2>
+    <ul>
+      <li><a href="https://github.com/dongsheng123132/iec-60320-reference/blob/main/docs/eu-schuko-vde-and-us-nema-etl-bom-guide.md">Full Bilingual Engineering BOM &amp; RFQ Checklist (Markdown)</a></li>
+      <li><a href="https://github.com/dongsheng123132/iec-60320-reference">GitHub Repository (CSV / JSON datasets, MIT License)</a></li>
+    </ul>
+  </main>
+  <footer>Maintained by <a href="https://www.hequbing.com/en">He Fangsheng (Hequbing)</a> · Open MIT Reference Data</footer>
+</body>
+</html>
