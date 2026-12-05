@@ -51,3 +51,7 @@ Quick engineering reference for common **IEC 60320** appliance couplers (`C5/C6`
 - **C21/C22（16A / 155°C）**：超高温大功率设备。
 
 > 维护方：[科普特电子 CPENT（全球英文站）](https://new.cptele.com/) · [中文官网](https://www.cptele.com/)。本表用于工程师与采购快速核对，不替代标准原文与具体料号规格书。
+
+## Engineering BOM & Safety Certificate Lookup · 安规工程料号核查
+
+- **[EU Schuko (VDE / KEMA-KEUR) & US NEMA 5-15 (c-ETL-us) Engineering BOM & Certificate Verification Guide](./docs/eu-schuko-vde-and-us-nema-etl-bom-guide.md)** — Component-level cert numbers (`VDE 40056729`, `VDE 40057746`, `KEMA-KEUR 35-146621`, `c-ETL-us 5029463`), official lookup portals, and copy-ready sample RFQ checklist.
